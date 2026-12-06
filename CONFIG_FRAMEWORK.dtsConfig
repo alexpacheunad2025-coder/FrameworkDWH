@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<DTSConfiguration>
+	<DTSConfigurationHeading>
+		<DTSConfigurationFileInfo GeneratedBy="Coomeva" GeneratedFromPackageName="DIM_XX" GeneratedFromPackageID="{2F8C0448-32C8-493F-9E05-E2CB348E724B}" GeneratedDate="13/04/2011 04:33:27 p.m."/>
+	</DTSConfigurationHeading>
+	<Configuration ConfiguredType="Property" Path="\Package.Connections[Framework_OLEDB].Properties[ConnectionString]" ValueType="String">
+	<ConfiguredValue>Data Source=DESKTOP-92R5TV5\MSSQLSERVER2019; User ID=ETL_DWH;Password=;Initial Catalog=Framework; Provider=SQLNCLI11.1;Persist Security Info=True;Auto Translate=False;</ConfiguredValue>
+	</Configuration>	
+</DTSConfiguration>
