@@ -1,0 +1,566 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="9/18/2025 4:02:37 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="DESKTOP-4VAPM6N"
+  DTS:CreatorName="DESKTOP-4VAPM6N\FREDY"
+  DTS:DTSID="{C80ED88F-559B-4E0C-8007-C0BF7B56AC00}"
+  DTS:EnableConfig="True"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1010.2"
+  DTS:LocaleID="9226"
+  DTS:ObjectName="ETL_FRAMEWORK"
+  DTS:PackageType="5"
+  DTS:ProtectionLevel="0"
+  DTS:VersionBuild="394"
+  DTS:VersionGUID="{A5C126CF-7D4D-45AC-8616-D370B1957751}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[AdventureWorks2019_OLEDB]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{bddd5dd4-1346-45a1-aa58-b07907ffa7c0}"
+      DTS:ObjectName="AdventureWorks2019_OLEDB">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=DESKTOP-92R5TV5\MSSQLSERVER2019;Initial Catalog=Framework;Provider=SQLNCLI11.1;Integrated Security=SSPI;Auto Translate=False;Application Name=SSIS-ETL_FRAMEWORK-{A74D6DCA-D0C8-4B1F-88E8-80445B3F4EB3}Framework_OLEDB;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Framework_OLEDB]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{A74D6DCA-D0C8-4B1F-88E8-80445B3F4EB3}"
+      DTS:ObjectName="Framework_OLEDB">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=DESKTOP-92R5TV5\MSSQLSERVER2019;Initial Catalog=Framework;Provider=SQLNCLI11.1;Integrated Security=SSPI;Auto Translate=False;Application Name=SSIS-ETL_FRAMEWORK-{A74D6DCA-D0C8-4B1F-88E8-80445B3F4EB3}Framework_OLEDB;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Configurations>
+    <DTS:Configuration
+      DTS:ConfigurationString="CONFIG_FRAMEWORK"
+      DTS:ConfigurationType="5"
+      DTS:CreationName=""
+      DTS:DTSID="{E0A26826-5B9F-4ACF-A7D0-0CB0928EE3CF}"
+      DTS:ObjectName="CONFIG_FRAMEWORK" />
+    <DTS:Configuration
+      DTS:ConfigurationString="&quot;Framework_OLEDB&quot;;&quot;[dbo].[PAR_SSIS]&quot;;&quot;Framework_OLEDB&quot;;"
+      DTS:ConfigurationType="7"
+      DTS:CreationName=""
+      DTS:DTSID="{621FDE14-EA1F-4526-BE71-793563AC3BA3}"
+      DTS:ObjectName="Framework_OLEDB" />
+    <DTS:Configuration
+      DTS:ConfigurationString="&quot;Framework_OLEDB&quot;;&quot;[dbo].[PAR_SSIS]&quot;;&quot;AdventureWorks2019_OLEDB&quot;;"
+      DTS:ConfigurationType="7"
+      DTS:CreationName=""
+      DTS:DTSID="{15C1404D-8677-4E29-BE14-753923DD70D3}"
+      DTS:ObjectName="AdventureWorks2019_OLEDB" />
+  </DTS:Configurations>
+  <DTS:LogProviders>
+    <DTS:LogProvider
+      DTS:ConfigString="Framework_OLEDB"
+      DTS:CreationName="Microsoft.LogProviderSQLServer"
+      DTS:Description="Writes log entries for events to a SQL Server database"
+      DTS:DTSID="{24368449-DDF3-4EB6-8D05-DDE561F5F381}"
+      DTS:ObjectName="SSIS log provider for SQL Server">
+      <DTS:ObjectData>
+        <InnerObject />
+      </DTS:ObjectData>
+    </DTS:LogProvider>
+  </DTS:LogProviders>
+  <DTS:Variables>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{52670B17-7C68-468C-8CD2-5F7EB1BA8D7C}"
+      DTS:IncludeInDebugDump="6789"
+      DTS:Namespace="User"
+      DTS:ObjectName="V_CONTROL">
+      <DTS:VariableValue
+        DTS:DataType="11">0</DTS:VariableValue>
+    </DTS:Variable>
+  </DTS:Variables>
+  <DTS:LoggingOptions
+    DTS:FilterKind="0"
+    DTS:LoggingMode="1">
+    <DTS:Property
+      DTS:DataType="8"
+      DTS:Name="EventFilter">4,7,OnError,13,OnQueryCancel,12,OnTaskFailed,9,OnWarning</DTS:Property>
+    <DTS:Property
+      DTS:EventName="OnError"
+      DTS:Name="ColumnFilter">
+      <DTS:Property
+        DTS:Name="Computer">-1</DTS:Property>
+      <DTS:Property
+        DTS:Name="Operator">-1</DTS:Property>
+      <DTS:Property
+        DTS:Name="SourceName">-1</DTS:Property>
+      <DTS:Property
+        DTS:Name="SourceID">-1</DTS:Property>
+      <DTS:Property
+        DTS:Name="ExecutionID">-1</DTS:Property>
+      <DTS:Property
+        DTS:Name="MessageText">-1</DTS:Property>
+      <DTS:Property
+        DTS:Name="DataBytes">-1</DTS:Property>
+    </DTS:Property>
+    <DTS:Property
+      DTS:EventName="OnQueryCancel"
+      DTS:Name="ColumnFilter">
+      <DTS:Property
+        DTS:Name="Computer">-1</DTS:Property>
+      <DTS:Property
+        DTS:Name="Operator">-1</DTS:Property>
+      <DTS:Property
+        DTS:Name="SourceName">-1</DTS:Property>
+      <DTS:Property
+        DTS:Name="SourceID">-1</DTS:Property>
+      <DTS:Property
+        DTS:Name="ExecutionID">-1</DTS:Property>
+      <DTS:Property
+        DTS:Name="MessageText">-1</DTS:Property>
+      <DTS:Property
+        DTS:Name="DataBytes">-1</DTS:Property>
+    </DTS:Property>
+    <DTS:Property
+      DTS:EventName="OnTaskFailed"
+      DTS:Name="ColumnFilter">
+      <DTS:Property
+        DTS:Name="Computer">-1</DTS:Property>
+      <DTS:Property
+        DTS:Name="Operator">-1</DTS:Property>
+      <DTS:Property
+        DTS:Name="SourceName">-1</DTS:Property>
+      <DTS:Property
+        DTS:Name="SourceID">-1</DTS:Property>
+      <DTS:Property
+        DTS:Name="ExecutionID">-1</DTS:Property>
+      <DTS:Property
+        DTS:Name="MessageText">-1</DTS:Property>
+      <DTS:Property
+        DTS:Name="DataBytes">-1</DTS:Property>
+    </DTS:Property>
+    <DTS:Property
+      DTS:EventName="OnWarning"
+      DTS:Name="ColumnFilter">
+      <DTS:Property
+        DTS:Name="Computer">-1</DTS:Property>
+      <DTS:Property
+        DTS:Name="Operator">-1</DTS:Property>
+      <DTS:Property
+        DTS:Name="SourceName">-1</DTS:Property>
+      <DTS:Property
+        DTS:Name="SourceID">-1</DTS:Property>
+      <DTS:Property
+        DTS:Name="ExecutionID">-1</DTS:Property>
+      <DTS:Property
+        DTS:Name="MessageText">-1</DTS:Property>
+      <DTS:Property
+        DTS:Name="DataBytes">-1</DTS:Property>
+    </DTS:Property>
+    <DTS:SelectedLogProviders>
+      <DTS:SelectedLogProvider
+        DTS:InstanceID="{24368449-DDF3-4EB6-8D05-DDE561F5F381}" />
+    </DTS:SelectedLogProviders>
+  </DTS:LoggingOptions>
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\CUERPO_ETL"
+      DTS:CreationName="STOCK:SEQUENCE"
+      DTS:Description="Sequence Container"
+      DTS:DTSID="{508F44CB-DD2C-44B3-B793-4EAAE29521A2}"
+      DTS:ExecutableType="STOCK:SEQUENCE"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="CUERPO_ETL">
+      <DTS:Variables />
+      <DTS:LoggingOptions
+        DTS:FilterKind="0" />
+      <DTS:Executables />
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\ETL_INICIALIZA_EJECUCION"
+      DTS:CreationName="STOCK:SEQUENCE"
+      DTS:Description="Sequence Container"
+      DTS:DTSID="{6E506386-9E96-4F7C-9DC3-4F7C956EB98B}"
+      DTS:ExecutableType="STOCK:SEQUENCE"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="ETL_INICIALIZA_EJECUCION">
+      <DTS:Variables />
+      <DTS:LoggingOptions
+        DTS:FilterKind="0" />
+      <DTS:Executables>
+        <DTS:Executable
+          DTS:refId="Package\ETL_INICIALIZA_EJECUCION\Actualiza en Ejecucion"
+          DTS:CreationName="Microsoft.ExecuteSQLTask"
+          DTS:Description="Tarea Ejecutar SQL"
+          DTS:DTSID="{096E6797-7C3E-4752-ACFC-1126C9BDA44C}"
+          DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Actualiza en Ejecucion"
+          DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2019; © 2019 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+          DTS:ThreadHint="0">
+          <DTS:Variables />
+          <DTS:LoggingOptions
+            DTS:FilterKind="0" />
+          <DTS:PropertyExpression
+            DTS:Name="SqlStatementSource">"UPDATE PAR_RegistroETL SET EnEjecucion_Bi = 1,Actualiza_DT = GETDATE() WHERE ETL_CD='"  + @[System::PackageName] + "'"</DTS:PropertyExpression>
+          <DTS:ObjectData>
+            <SQLTask:SqlTaskData
+              SQLTask:Connection="{A74D6DCA-D0C8-4B1F-88E8-80445B3F4EB3}"
+              SQLTask:SqlStatementSource="UPDATE PAR_RegistroETL SET EnEjecucion_Bi = 1,Actualiza_DT = GETDATE() WHERE ETL_CD='ETL_FRAMEWORK'" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\ETL_INICIALIZA_EJECUCION\Inserta log Evento"
+          DTS:CreationName="Microsoft.ExecuteSQLTask"
+          DTS:Description="Tarea Ejecutar SQL"
+          DTS:DTSID="{E850E7C9-DB8C-4AC2-B535-BAD240F3F4A0}"
+          DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Inserta log Evento"
+          DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2019; © 2019 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+          DTS:ThreadHint="1">
+          <DTS:Variables />
+          <DTS:LoggingOptions
+            DTS:FilterKind="0" />
+          <DTS:PropertyExpression
+            DTS:Name="SqlStatementSource">"INSERT INTO dbo.LOGEventosCargas VALUES('" + @[System::PackageName] + "',2,'ESTE PROCESO ESTA DESHABILITADO','"+  (DT_STR, 150, 1252)@[System::ExecutionInstanceGUID] +"','"+ (DT_STR, 150, 1252)( (DT_DBTIMESTAMP) @[System::StartTime]) +"')"</DTS:PropertyExpression>
+          <DTS:ObjectData>
+            <SQLTask:SqlTaskData
+              SQLTask:Connection="{A74D6DCA-D0C8-4B1F-88E8-80445B3F4EB3}"
+              SQLTask:SqlStatementSource="INSERT INTO dbo.LOGEventosCargas VALUES('ETL_FRAMEWORK',2,'ESTE PROCESO ESTA DESHABILITADO','{4518E7E2-3655-4F6C-A57D-F00772DB2D94}','2026-12-06 18:07:01')" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\ETL_INICIALIZA_EJECUCION\Verifica si esta Habilitado"
+          DTS:CreationName="Microsoft.ExecuteSQLTask"
+          DTS:Description="Tarea Ejecutar SQL"
+          DTS:DTSID="{FC2BAF30-ABE1-4C5D-96C1-FB2DC1A968F9}"
+          DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Verifica si esta Habilitado"
+          DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2019; © 2019 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+          DTS:ThreadHint="0">
+          <DTS:Variables />
+          <DTS:LoggingOptions
+            DTS:FilterKind="0" />
+          <DTS:PropertyExpression
+            DTS:Name="SqlStatementSource">"SELECT CASE
+		 when Habilitado_Bi = 1 and EnEjecucion_Bi = 0 then 1
+		 else 0
+		 end Habilitado_Bi FROM PAR_RegistroETL WHERE ETL_CD = '" + @[System::PackageName] + "'"</DTS:PropertyExpression>
+          <DTS:ObjectData>
+            <SQLTask:SqlTaskData
+              SQLTask:Connection="{A74D6DCA-D0C8-4B1F-88E8-80445B3F4EB3}"
+              SQLTask:SqlStatementSource="SELECT CASE&#xA;&#x9;&#x9; when Habilitado_Bi = 1 and EnEjecucion_Bi = 0 then 1&#xA;&#x9;&#x9; else 0&#xA;&#x9;&#x9; end Habilitado_Bi FROM PAR_RegistroETL WHERE ETL_CD = 'ETL_FRAMEWORK'"
+              SQLTask:ResultType="ResultSetType_SingleRow" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask">
+              <SQLTask:ResultBinding
+                SQLTask:ResultName="0"
+                SQLTask:DtsVariableName="User::V_CONTROL" />
+            </SQLTask:SqlTaskData>
+          </DTS:ObjectData>
+        </DTS:Executable>
+      </DTS:Executables>
+      <DTS:PrecedenceConstraints>
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\ETL_INICIALIZA_EJECUCION.PrecedenceConstraints[Constraint 4]"
+          DTS:CreationName=""
+          DTS:DTSID="{5EA7BA70-3A95-4A48-ACB4-A8905AD12A9A}"
+          DTS:EvalOp="3"
+          DTS:Expression="@[User::V_CONTROL] == TRUE"
+          DTS:From="Package\ETL_INICIALIZA_EJECUCION\Verifica si esta Habilitado"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Constraint 4"
+          DTS:To="Package\ETL_INICIALIZA_EJECUCION\Actualiza en Ejecucion" />
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\ETL_INICIALIZA_EJECUCION.PrecedenceConstraints[Restricción 3]"
+          DTS:CreationName=""
+          DTS:DTSID="{0CD0E97B-3AF3-491A-8F04-A47067F8CF05}"
+          DTS:EvalOp="3"
+          DTS:Expression="@[User::V_CONTROL] == FALSE"
+          DTS:From="Package\ETL_INICIALIZA_EJECUCION\Verifica si esta Habilitado"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Restricción 3"
+          DTS:To="Package\ETL_INICIALIZA_EJECUCION\Inserta log Evento" />
+      </DTS:PrecedenceConstraints>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\PROCESO_FINALIZA"
+      DTS:CreationName="STOCK:SEQUENCE"
+      DTS:Description="Sequence Container"
+      DTS:DTSID="{86B9DD98-BC86-4C21-9DED-966588AC35A2}"
+      DTS:ExecutableType="STOCK:SEQUENCE"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="PROCESO_FINALIZA">
+      <DTS:Variables />
+      <DTS:LoggingOptions
+        DTS:FilterKind="0" />
+      <DTS:Executables>
+        <DTS:Executable
+          DTS:refId="Package\PROCESO_FINALIZA\Actualiza la Ejecucion"
+          DTS:CreationName="Microsoft.ExecuteSQLTask"
+          DTS:Description="Tarea Ejecutar SQL"
+          DTS:DTSID="{1E003592-87F6-422A-811A-7EEF1BB093CC}"
+          DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Actualiza la Ejecucion"
+          DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2019; © 2019 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+          DTS:ThreadHint="0">
+          <DTS:Variables />
+          <DTS:LoggingOptions
+            DTS:FilterKind="0" />
+          <DTS:PropertyExpression
+            DTS:Name="SqlStatementSource">"UPDATE PAR_RegistroETL SET EnEjecucion_BI = 0,Actualiza_DT = GETDATE() WHERE ETL_CD='"  + @[System::PackageName] + "'"</DTS:PropertyExpression>
+          <DTS:ObjectData>
+            <SQLTask:SqlTaskData
+              SQLTask:Connection="{A74D6DCA-D0C8-4B1F-88E8-80445B3F4EB3}"
+              SQLTask:SqlStatementSource="UPDATE PAR_RegistroETL SET EnEjecucion_BI = 0,Actualiza_DT = GETDATE() WHERE ETL_CD='ETL_FRAMEWORK'" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\PROCESO_FINALIZA\Actualiza LOG Ejecucion"
+          DTS:CreationName="Microsoft.ExecuteSQLTask"
+          DTS:Description="Tarea Ejecutar SQL"
+          DTS:DTSID="{c5dc81b2-991a-48fe-a654-4eed731870ec}"
+          DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Actualiza LOG Ejecucion"
+          DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2019; © 2019 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+          DTS:ThreadHint="0">
+          <DTS:Variables />
+          <DTS:LoggingOptions
+            DTS:FilterKind="0" />
+          <DTS:PropertyExpression
+            DTS:Name="SqlStatementSource">"INSERT INTO [dbo].[LOGEventosCargas]
+           ([ETL_CD]
+           ,[TipoEvento_SK]
+           ,[Evento_DS]
+           ,[Ejecucion_ID]
+           ,[Inserta_DT])
+     VALUES
+           ('ETL_FRAMEWORK'
+           ,1
+           ,'PROCESO FINALIZADO CORRECTAMENTE'
+           ,'{147B8E75-E4F1-4132-BA65-28FF6337644C}'
+           ,GETDATE())
+GO"</DTS:PropertyExpression>
+          <DTS:ObjectData>
+            <SQLTask:SqlTaskData
+              SQLTask:Connection="{A74D6DCA-D0C8-4B1F-88E8-80445B3F4EB3}"
+              SQLTask:SqlStatementSource="INSERT INTO [dbo].[LOGEventosCargas]&#xA;           ([ETL_CD]&#xA;           ,[TipoEvento_SK]&#xA;           ,[Evento_DS]&#xA;           ,[Ejecucion_ID]&#xA;           ,[Inserta_DT])&#xA;     VALUES&#xA;           ('ETL_FRAMEWORK'&#xA;           ,1&#xA;           ,'PROCESO FINALIZADO CORRECTAMENTE'&#xA;           ,'{147B8E75-E4F1-4132-BA65-28FF6337644C}'&#xA;           ,GETDATE())&#xA;GO" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+          </DTS:ObjectData>
+        </DTS:Executable>
+      </DTS:Executables>
+      <DTS:PrecedenceConstraints>
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\PROCESO_FINALIZA.PrecedenceConstraints[Constraint]"
+          DTS:CreationName=""
+          DTS:DTSID="{7734EBCA-003D-4CCE-805F-7198147D1D2D}"
+          DTS:From="Package\PROCESO_FINALIZA\Actualiza la Ejecucion"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Constraint"
+          DTS:To="Package\PROCESO_FINALIZA\Actualiza LOG Ejecucion" />
+      </DTS:PrecedenceConstraints>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint]"
+      DTS:CreationName=""
+      DTS:DTSID="{7C5805FB-5A73-4B4B-B6BE-663C1718AC61}"
+      DTS:EvalOp="3"
+      DTS:Expression="@[User::V_CONTROL] == TRUE"
+      DTS:From="Package\ETL_INICIALIZA_EJECUCION"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint"
+      DTS:To="Package\CUERPO_ETL" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 3]"
+      DTS:CreationName=""
+      DTS:DTSID="{F06F649C-15D7-4E35-941E-51F4062ED597}"
+      DTS:Expression="@[User::v_Corte] == &quot;0&quot;"
+      DTS:From="Package\CUERPO_ETL"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 3"
+      DTS:To="Package\PROCESO_FINALIZA" />
+  </DTS:PrecedenceConstraints>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        <ContainerLayout
+          HeaderHeight="43"
+          IsExpanded="True"
+          PanelSize="182,205"
+          Size="182,248"
+          Id="Package\CUERPO_ETL"
+          TopLeft="269,471" />
+        <NodeLayout
+          Size="190,42"
+          Id="Package\ETL_INICIALIZA_EJECUCION\Actualiza en Ejecucion"
+          TopLeft="10.7592584801679,115.218518576106" />
+        <NodeLayout
+          Size="167,42"
+          Id="Package\ETL_INICIALIZA_EJECUCION\Inserta log Evento"
+          TopLeft="280.5,6.50000000000004" />
+        <NodeLayout
+          Size="197,42"
+          Id="Package\ETL_INICIALIZA_EJECUCION\Verifica si esta Habilitado"
+          TopLeft="5.5,5.5" />
+        <EdgeLayout
+          Id="Package\ETL_INICIALIZA_EJECUCION.PrecedenceConstraints[Constraint 4]"
+          TopLeft="104.879629240084,47.5">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,67.718518576106"
+              Start="0,0"
+              End="0,60.218518576106">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,60.218518576106" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-8,22.109259288053,16,16"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\ETL_INICIALIZA_EJECUCION.PrecedenceConstraints[Restricción 3]"
+          TopLeft="202.5,27">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="78,0"
+              Start="0,0"
+              End="70.5,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="70.5,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="27.25,5,16,16"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <ContainerLayout
+          HeaderHeight="43"
+          IsExpanded="True"
+          PanelSize="452,212"
+          Size="452,255"
+          Id="Package\ETL_INICIALIZA_EJECUCION"
+          TopLeft="129,147" />
+        <NodeLayout
+          Size="180,42"
+          Id="Package\PROCESO_FINALIZA\Actualiza la Ejecucion"
+          TopLeft="7.50000000000001,5.5" />
+        <NodeLayout
+          Size="192,42"
+          Id="Package\PROCESO_FINALIZA\Actualiza LOG Ejecucion"
+          TopLeft="7.50000000000001,107.5" />
+        <EdgeLayout
+          Id="Package\PROCESO_FINALIZA.PrecedenceConstraints[Constraint]"
+          TopLeft="100.5,47.5">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,60"
+              Start="0,0"
+              End="0,52.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,52.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <ContainerLayout
+          HeaderHeight="43"
+          IsExpanded="True"
+          PanelSize="202,205"
+          Size="202,248"
+          Id="Package\PROCESO_FINALIZA"
+          TopLeft="263,870" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint]"
+          TopLeft="357.5,402">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,69"
+              Start="0,0"
+              End="0,61.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,61.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-8,22.75,16,16"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 3]"
+          TopLeft="360.25,719">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,151"
+              Start="0,0"
+              End="0,143.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,143.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>
